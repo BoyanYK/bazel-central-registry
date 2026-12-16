@@ -18,7 +18,7 @@ jobs:
           egress-policy: audit
 
       - name: Run bot
-        uses: bazelbuild/continuous-integration/actions/bcr-pr-reviewer@7afbb2fc86b7d22df3372009919f467086cce73d # master
+        uses: bazelbuild/continuous-integration/actions/bcr-pr-reviewer@2d5ff963b26afaba074981d3ec780c108f85ec9e # master
         with:
           token: ${{ secrets.BCR_PR_REVIEW_HELPER_TOKEN }}
           action-type: skip_check
